@@ -106,5 +106,4 @@ chrome.runtime.onMessage.addListener((request, sender, sendResponse) => {
     // Observe DOM changes to add the button when the container is available
     checkAndAddShareButtons();
   }
-  return true;
 });
